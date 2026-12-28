@@ -1,0 +1,32 @@
+version = "1.0"
+
+[metadata]
+author_name = "atlas-workbuddy"
+difficulty = "hard"
+category = "software-engineering"
+tags = ["wechat-miniprogram", "javascript", "nodejs", "feature-implementation", "full-stack", "hard"]
+source = "original"
+license = "MIT"
+task_id = "clawhunt-B5-feature-10262"
+notes = "原创合成工程（困难档）：45 条合成通知（order/chat/price/system 混合已读未读，部分共享 refId 用于聚合）；五项扩展能力（聚合折叠/免打扰与静音时段/TabBar 红点/轮询退避/离线缓存兜底）；35 条黑盒用例、30 项单点回退变异；零第三方依赖。"
+
+[task]
+name = "weapp-notification-center-hard"
+description = "在既有校园二手小程序工程（列表/详情/发布）中实现困难档消息通知中心：首屏列表分页、未读计数、5 个分类 tab 切换与乱序响应保护、触底加载、下拉刷新、标记已读/全部已读、按四类通知跳转、空态与失败重试；并扩展同商品/同会话聚合折叠与展开、免打扰开关与静音时段（本地持久化、跨页生效）、TabBar 未读红点汇总与清零、轮询退避（15s 起、连续失败指数退避封顶 120s、onHide 停止）、离线缓存兜底与手动重试；保持既有页面回归通过。"
+instruction_path = "instruction.md"
+workspace_dir = "environment/workspace"
+solve_script = "solution/solve.sh"
+test_script = "tests/test.sh"
+
+[verifier]
+timeout_sec = 240
+reward_file = "/logs/verifier/reward.txt"
+reward_success = "1"
+reward_failure = "0"
+
+[environment]
+build_timeout_sec = 600
+cpus = 1
+memory_mb = 1024
+storage_mb = 2048
+internet = false

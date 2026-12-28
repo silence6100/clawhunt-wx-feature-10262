@@ -1,0 +1,37 @@
+<view class="messages-page">
+  <view class="tabs">
+    <view class="tab {{activeTab === item.key ? 'active' : ''}}" wx:for="{{tabs}}" wx:key="key" data-key="{{item.key}}" bindtap="onTabTap">{{item.label}}</view>
+  </view>
+  <view class="topbar">
+    <text class="unread">未读 {{unread}}</text>
+    <text class="badge" wx:if="{{badge > 0}}">红点 {{badge}}</text>
+    <switch class="dnd" checked="{{prefs.dnd}}" bindchange="onToggleDnd" />
+    <text class="read-all" bindtap="markAllRead">全部已读</text>
+  </view>
+  <view class="offline" wx:if="{{fromCache}}">
+    <text>{{error}}</text>
+    <text class="retry" bindtap="onRetry">重试</text>
+  </view>
+  <view class="error" wx:if="{{error && !fromCache}}">
+    <text>{{error}}</text>
+    <text class="retry" bindtap="onRetry">重试</text>
+  </view>
+  <view class="list">
+    <view class="group" wx:for="{{groups}}" wx:key="key">
+      <view class="group-head" data-key="{{item.key}}" bindtap="onToggleGroup">
+        <text class="msg-title">{{item.latest.title}}</text>
+        <text class="msg-body">{{item.latest.body}}</text>
+        <text class="group-count" wx:if="{{item.count > 1}}">{{item.count}} 条</text>
+        <text class="group-unread" wx:if="{{item.unreadCount > 0}}">{{item.unreadCount}} 条未读</text>
+      </view>
+      <view class="group-body" wx:if="{{item.expanded}}">
+        <view class="msg {{child.read ? '' : 'unread'}}" wx:for="{{item.items}}" wx:for-item="child" wx:key="id" data-id="{{child.id}}" data-index="{{index}}" bindtap="onItemTap">
+          <text class="msg-title">{{child.title}}</text>
+          <text class="msg-body">{{child.body}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="empty" wx:if="{{!loading && items.length === 0 && !error}}">暂无消息</view>
+  <view class="loading" wx:if="{{loading}}">加载中…</view>
+</view>

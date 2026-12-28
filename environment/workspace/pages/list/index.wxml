@@ -1,0 +1,15 @@
+<view class="page">
+  <view class="goods-list">
+    <view class="goods-card" wx:for="{{items}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+      <image class="cover" src="{{item.images[0]}}" mode="aspectFill" />
+      <view class="info">
+        <text class="title">{{item.title}}</text>
+        <text class="price">¥{{item.priceYuan}}</text>
+      </view>
+    </view>
+  </view>
+  <view class="empty" wx:if="{{!loading && items.length === 0}}">暂无商品</view>
+  <view class="footer-bar">
+    <button class="btn-primary" bindtap="goPublish">发布闲置</button>
+  </view>
+</view>

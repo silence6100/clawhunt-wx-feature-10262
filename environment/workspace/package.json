@@ -1,0 +1,9 @@
+{
+  "name": "campus-market-miniprogram",
+  "version": "1.0.0",
+  "private": true,
+  "description": "校园二手交易小程序（教学/评测样例工程，合成数据）",
+  "scripts": {
+    "mock": "node mocks/server.js"
+  }
+}

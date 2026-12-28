@@ -1,0 +1,22 @@
+<view class="publish-page">
+  <view class="field">
+    <text class="label">标题</text>
+    <input class="input" value="{{form.title}}" placeholder="例如：九成新高数教材" data-field="title" bindinput="onInput" />
+  </view>
+  <view class="field">
+    <text class="label">描述</text>
+    <textarea class="textarea" value="{{form.description}}" placeholder="成色、交易方式等" data-field="description" bindinput="onInput" />
+  </view>
+  <view class="field">
+    <text class="label">价格（元）</text>
+    <input class="input" type="digit" value="{{form.priceYuan}}" placeholder="0.00" data-field="priceYuan" bindinput="onInput" />
+  </view>
+  <view class="field">
+    <text class="label">分类</text>
+    <view class="cats">
+      <view class="cat {{form.category === item.key ? 'active' : ''}}" wx:for="{{categories}}" wx:key="key" data-key="{{item.key}}" bindtap="onCategoryTap">{{item.label}}</view>
+    </view>
+  </view>
+  <view class="error" wx:if="{{errors}}">{{errors}}</view>
+  <button class="btn-primary" loading="{{submitting}}" bindtap="submit">发布</button>
+</view>

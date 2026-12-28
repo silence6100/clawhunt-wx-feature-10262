@@ -1,0 +1,15 @@
+<view class="page" wx:if="{{!loading && goods}}">
+  <view class="detail-cover">
+    <image wx:if="{{goods.images[0]}}" src="{{goods.images[0]}}" mode="aspectFill" />
+  </view>
+  <view class="detail-body">
+    <text class="title">{{goods.title}}</text>
+    <text class="price">¥{{goods.priceYuan}}</text>
+    <text class="desc">{{goods.description}}</text>
+  </view>
+  <view class="footer-bar">
+    <button class="btn-primary" data-id="{{goods.id}}" bindtap="goEdit">编辑</button>
+  </view>
+</view>
+<view class="loading" wx:elif="{{loading}}">加载中…</view>
+<view class="empty" wx:else>{{error}}</view>

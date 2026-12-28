@@ -1,0 +1,365 @@
+[
+ {
+  "name": "E0 空提交（未实现骨架）",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 47.3,
+  "counts": {
+   "tests": 35,
+   "pass": 6,
+   "fail": 29
+  }
+ },
+ {
+  "name": "ORACLE 参考解",
+  "reward": 1,
+  "expect": "1",
+  "seconds": 3.2,
+  "counts": {
+   "tests": 35,
+   "pass": 35,
+   "fail": 0
+  }
+ },
+ {
+  "name": "M1 去掉乱序响应保护",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.3,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M2 切换 tab 不重新加载",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 17.8,
+  "counts": {
+   "tests": 35,
+   "pass": 27,
+   "fail": 8
+  }
+ },
+ {
+  "name": "M3 触底不检查 finished",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.2,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M4 点击未读不置已读不调接口",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 15.3,
+  "counts": {
+   "tests": 35,
+   "pass": 29,
+   "fail": 6
+  }
+ },
+ {
+  "name": "M5 点击条目不跳转",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.1,
+  "counts": {
+   "tests": 35,
+   "pass": 31,
+   "fail": 4
+  }
+ },
+ {
+  "name": "M6 全部已读固定传 all",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 6.1,
+  "counts": {
+   "tests": 35,
+   "pass": 33,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M7 生命周期不清理定时器",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.2,
+  "counts": {
+   "tests": 35,
+   "pass": 33,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M8 失败不写 error 文案",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 9.0,
+  "counts": {
+   "tests": 35,
+   "pass": 32,
+   "fail": 3
+  }
+ },
+ {
+  "name": "M9 下拉刷新不调用 stopPullDownRefresh",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 6.2,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M10 点击未读未减未读数",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 9.0,
+  "counts": {
+   "tests": 35,
+   "pass": 30,
+   "fail": 5
+  }
+ },
+ {
+  "name": "M11 触底翻页退化为重载第 1 页",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 9.2,
+  "counts": {
+   "tests": 35,
+   "pass": 32,
+   "fail": 3
+  }
+ },
+ {
+  "name": "M12 价格类跳转映射缺失",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.3,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M13 互动类跳转错页",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.2,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M14 空结果不标记 finished",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 6.3,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M15 聚合退化为每条一组",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 15.1,
+  "counts": {
+   "tests": 35,
+   "pass": 29,
+   "fail": 6
+  }
+ },
+ {
+  "name": "M16 组内未读统计恒为 0",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.3,
+  "counts": {
+   "tests": 35,
+   "pass": 33,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M17 展开/折叠切换无效",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.2,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M18 切 tab 不清空展开态",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.2,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M19 免打扰不抑制红点",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 14.9,
+  "counts": {
+   "tests": 35,
+   "pass": 31,
+   "fail": 4
+  }
+ },
+ {
+  "name": "M20 静音时段被忽略（只看 dnd）",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 6.1,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M21 onShow 不重新读取偏好（不跨页）",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 8.9,
+  "counts": {
+   "tests": 35,
+   "pass": 33,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M22 轮询失败不退避",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 9.0,
+  "counts": {
+   "tests": 35,
+   "pass": 33,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M23 退避无上限封顶",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.4,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M24 轮询成功后不恢复基础间隔",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 6.1,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M25 列表失败不使用离线缓存兜底",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 6.0,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M26 onRetry 不执行重试",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 9.0,
+  "counts": {
+   "tests": 35,
+   "pass": 33,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M27 缓存兜底不校验分类",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.2,
+  "counts": {
+   "tests": 35,
+   "pass": 34,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M28 全部已读后不更新红点",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 9.3,
+  "counts": {
+   "tests": 35,
+   "pass": 33,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M29 成功加载不写入离线缓存",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.3,
+  "counts": {
+   "tests": 35,
+   "pass": 33,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M30 红点不调用 setTabBarBadge",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 3.3,
+  "counts": {
+   "tests": 35,
+   "pass": 33,
+   "fail": 2
+  }
+ },
+ {
+  "name": "ALT 第二实现（独立写法）",
+  "reward": 1,
+  "expect": "1",
+  "seconds": 3.2,
+  "counts": {
+   "tests": 35,
+   "pass": 35,
+   "fail": 0
+  }
+ }
+]

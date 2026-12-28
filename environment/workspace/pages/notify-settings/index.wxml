@@ -1,0 +1,23 @@
+<view class="notify-settings">
+  <view class="row">
+    <text class="label">免打扰</text>
+    <switch checked="{{dnd}}" bindchange="onToggleDnd" />
+  </view>
+  <view class="row">
+    <text class="label">静音时段</text>
+    <switch checked="{{quietEnabled}}" bindchange="onToggleQuiet" />
+  </view>
+  <view class="row">
+    <text class="label">开始时间</text>
+    <picker mode="time" value="{{quietStart}}" data-field="quietStart" bindchange="onTimeChange">
+      <text class="value">{{quietStart}}</text>
+    </picker>
+  </view>
+  <view class="row">
+    <text class="label">结束时间</text>
+    <picker mode="time" value="{{quietEnd}}" data-field="quietEnd" bindchange="onTimeChange">
+      <text class="value">{{quietEnd}}</text>
+    </picker>
+  </view>
+  <view class="tip">免打扰开启或处于静音时段时，消息页不显示红点、不弹出提醒；设置立即保存并跨页生效。</view>
+</view>
